@@ -1,0 +1,6 @@
+tokens/
+node_modules/
+/bot_number.js
+temp/*
+media.encrypted
+iniciar_bot.sh
